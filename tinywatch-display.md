@@ -5,7 +5,7 @@ To use the tinywatch-display plugin:
 2. Include the `tinywatch-display.h` header file to the `tinywatch.ino` sketch.
 3. Call `TinyWatchDisplay::manageDisplay()` in the `loop` function of the `tinywatch.ino` sketch.
 
-# void TinyWatchTime::setup()
+# void TinyWatchDisplay::setup()
 > This function creates an instance of [TinyScreen](https://github.com/TinyCircuits/TinyCircuits-TinyScreen_Lib/blob/518460697381dd8d1c6908e4b0ea04589f934771/TinyScreen.h) that manages the display.
 
 # void TinyWatchDisplay::manageDisplay()
