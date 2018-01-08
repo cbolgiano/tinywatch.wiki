@@ -10,14 +10,14 @@ To use the tinywatch-time plugin:
 # void TinyWatchTime::setup()
 > This function creates the [BLECharacteristic](https://github.com/sandeepmistry/arduino-BLEPeripheral/blob/5c20a1b76f5c60875706ee738a665d16cee3e160/src/BLECharacteristic.h) that is used to capture time and date information from master (phone).
 
-# void TinyWatchTime::drawTime(TinyScreen display)
+### void TinyWatchTime::drawTime(TinyScreen display)
 > The `display` parameter is used to reference [TinyScreen](https://github.com/TinyCircuits/TinyCircuits-TinyScreen_Lib/blob/518460697381dd8d1c6908e4b0ea04589f934771/TinyScreen.h).  This function will draw the current time in hh:mm:ss format on the center of the screen.
 
-# void TinyWatchTime::drawTime(TinyScreen display, int x, int y, FONT_INFO fontDescriptor)
+### void TinyWatchTime::drawTime(TinyScreen display, int x, int y, FONT_INFO fontDescriptor)
 > The `display` parameter is used to reference [TinyScreen](https://github.com/TinyCircuits/TinyCircuits-TinyScreen_Lib/blob/518460697381dd8d1c6908e4b0ea04589f934771/TinyScreen.h).  This function will draw the current time in hh:mm:ss format starting at position `x` and `y` in the font defined by `fontDescriptor`.
 
-# void TinyWatchTime::drawDate(TinyScreen display)
+### void TinyWatchTime::drawDate(TinyScreen display)
 > The `display` parameter is used to reference [TinyScreen](https://github.com/TinyCircuits/TinyCircuits-TinyScreen_Lib/blob/518460697381dd8d1c6908e4b0ea04589f934771/TinyScreen.h).  This function will draw the current date in MM-DD-YYYY format on the center of the screen.
 
-# void TinyWatchTime::drawTime(TinyScreen display, int x, int y, FONT_INFO fontDescriptor)
+### void TinyWatchTime::drawTime(TinyScreen display, int x, int y, FONT_INFO fontDescriptor)
 > The `display` parameter is used to reference [TinyScreen](https://github.com/TinyCircuits/TinyCircuits-TinyScreen_Lib/blob/518460697381dd8d1c6908e4b0ea04589f934771/TinyScreen.h).  This function will draw the current date in MM-DD-YYYY format starting at position `x` and `y` in the font defined by `fontDescriptor`.
